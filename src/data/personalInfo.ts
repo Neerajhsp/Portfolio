@@ -11,7 +11,7 @@ export const personalInfo: PersonalInfo = {
   ],
   status: "B.Tech CSE 7th Semester Student",
   location: "India",
-  phones: ["+91-7696215135", "+91-7814250054"],
+  phones: ["+91-7696215135", "+91-7814762376"],
   email: "rk9873671@gmail.com",
   linkedin: "https://www.linkedin.com/in/neeraj-kumar-98125640a",
   github: "https://github.com/Neerajhsp",
