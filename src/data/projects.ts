@@ -1,0 +1,101 @@
+import type { Project } from "../types";
+
+export const projects: Project[] = [
+  {
+    id: "bank-management-system-pro",
+    title: "Bank Management System Pro",
+    shortDescription:
+      "A professional console-based Banking Management System built in C++ using OOP and file handling for persistent data storage.",
+    longDescription:
+      "Bank Management System Pro is a full-featured console banking application engineered around object-oriented design principles. It models real banking workflows — account creation, transactions, reporting and customer management — with all data persisted to disk via file handling, so the system behaves like a real backend even without a database. The project was built to demonstrate clean separation of concerns, robust input validation, and confident handling of edge cases like insufficient balance or invalid account lookups.",
+    technologies: ["C++", "OOP", "STL", "File Handling", "CMake", "VS Code"],
+    features: [
+      "Admin Login",
+      "Create Account",
+      "Savings and Current Account",
+      "Deposit Money",
+      "Withdraw Money",
+      "Transfer Money",
+      "Balance Inquiry",
+      "Mini Statement",
+      "Transaction History",
+      "Customer Search",
+      "Update Customer Details",
+      "Delete Account",
+      "Interest Calculator",
+      "Loan Eligibility Calculator",
+      "Monthly Report",
+      "Export Reports",
+      "File Handling for Data Storage",
+    ],
+    github: "https://github.com/Neerajhsp/BankManagementSystemPro",
+    image: "/assets/images/bank-management.jpg",
+    category: "C++",
+    status: "Completed",
+    date: "2025",
+    tags: ["banking", "console-app", "oop", "file-handling"],
+    difficulty: "Advanced",
+  },
+  {
+    id: "weather-app",
+    title: "Weather App",
+    shortDescription:
+      "A console-based weather application in C++ that fetches and displays live weather data for any city via a Weather API.",
+    longDescription:
+      "This C++ Weather App integrates a third-party REST API to deliver real-time weather data straight to the terminal. It handles HTTP requests with libcurl, parses JSON responses, and gracefully manages failure states like invalid city names or unreachable endpoints. The project demonstrates working comfortably outside the comfort zone of typical CRUD console apps — talking to live external services from C++ and shaping raw JSON into a clean, readable report.",
+    technologies: ["C++", "REST API", "JSON Parsing", "libcurl", "CMake", "VS Code"],
+    features: [
+      "Search weather by city name",
+      "Real-time temperature",
+      "Humidity information",
+      "Wind speed",
+      "Weather condition",
+      "Clean console interface",
+      "Fast API response",
+      "Error handling for invalid city names",
+      "API integration",
+    ],
+    github: "https://github.com/Neerajhsp/Weather-app",
+    image: "/assets/images/weather-app.jpg",
+    category: "C++",
+    status: "Completed",
+    date: "2025",
+    tags: ["weather", "api", "json", "libcurl"],
+    difficulty: "Intermediate",
+  },
+  {
+    id: "typemaster-pro",
+    title: "TypeMaster Pro",
+    shortDescription:
+      "A modern typing speed test desktop app built with Python and CustomTkinter, tracking live performance metrics.",
+    longDescription:
+      "TypeMaster Pro is a desktop typing trainer that scores real-time words-per-minute, accuracy, and mistake count as the user types against randomly generated sentences. Built on Python with CustomTkinter for a modern, native-feeling UI, the project is structured around clean OOP design so new test modes or scoring rules can be added without touching the UI layer. It was built to practice translating a CLI-style idea into a polished, responsive desktop interface.",
+    technologies: ["Python", "CustomTkinter", "OOP"],
+    features: [
+      "Real-time Typing Speed",
+      "Live Accuracy",
+      "Mistakes Counter",
+      "Progress Bar",
+      "Random Sentences",
+      "Modern User Interface",
+      "Object-Oriented Programming",
+    ],
+    github: "https://github.com/Neerajhsp/TypeMaster-Pro",
+    image: "/assets/images/typemaster-pro.jpg",
+    category: "Python",
+    status: "Completed",
+    date: "2025",
+    tags: ["typing-test", "desktop-app", "gui", "python"],
+    difficulty: "Intermediate",
+  },
+];
+
+export const projectCategories = [
+  "All",
+  "C++",
+  "Python",
+  "Frontend",
+  "Full Stack",
+  "Data Analytics",
+  "Other",
+] as const;
